@@ -1,6 +1,6 @@
 # Welcome to the solid-barnacle wiki!
 
-<img src='https://bit.ly/2QuZGxD' height='60' alt='Barnacle' />
+<img src='https://bit.ly/2QuZGxD' height='360' alt='Barnacle' />
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Pharetra massa massa ultricies mi quis hendrerit dolor. Libero enim sed faucibus turpis in eu mi bibendum. Dapibus ultrices in iaculis nunc. Commodo nulla facilisi nullam vehicula ipsum a. In egestas erat imperdiet sed. Iaculis at erat pellentesque adipiscing. Consectetur libero id faucibus nisl. Eget nullam non nisi est sit amet facilisis magna etiam. Auctor eu augue ut lectus arcu bibendum at varius. Nibh tellus molestie nunc non blandit. Iaculis urna id volutpat lacus laoreet. Amet mattis vulputate enim nulla aliquet. Vel eros donec ac odio tempor orci dapibus. Tristique risus nec feugiat in fermentum posuere. Amet risus nullam eget felis eget nunc lobortis mattis. Pellentesque pulvinar pellentesque habitant morbi tristique senectus et netus. Etiam erat velit scelerisque in dictum non. Neque volutpat ac tincidunt vitae semper quis.
 
